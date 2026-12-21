@@ -1,0 +1,11 @@
+# BugReport
+
+> Maintainers store configuration in their repository, users call the tool to generate high quality bug reports easily.
+
+## Usage
+
+- [Overview](<https://pawamoy.github.io/bugreport/0.1.1/index.md>)
+
+## API
+
+- [API reference](<https://pawamoy.github.io/bugreport/0.1.1/reference/api/index.md>)
